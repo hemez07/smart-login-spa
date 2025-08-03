@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartLoginApp</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Identity & JWT decoder -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/jwt-decode/build/jwt-decode.min.js"></script>
+  <script src="auth.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to SmartLoginApp</h1>
+
+    <!-- Google Sign-In -->
+    <div id="g_id_onload"
+         data-client_id="974697819559-4cq1omjfh0jc2eqgn18llrt6g9btkoi6.apps.googleusercontent.com"
+         data-callback="handleCredentialResponse"
+         data-auto_prompt="false">
+    </div>
+
+    <div class="g_id_signin"
+         data-type="standard"
+         data-size="large"
+         data-theme="outline">
+    </div>
+
+    <!-- Display area -->
+    <div id="user-info"></div>
+  </div>
+</body>
+</html>
